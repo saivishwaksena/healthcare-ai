@@ -1,0 +1,11 @@
+# Core app (this file is what Vercel installs)
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+python-dotenv>=1.0
+pillow>=10.0
+numpy>=1.26
+faiss-cpu>=1.8
+scikit-learn>=1.4      # TF-IDF fallback when no embedding key is set
+openai>=1.30           # OpenAI chat + embeddings, also used for Grok and Groq
+google-genai>=1.0      # only needed for LLM_PROVIDER=gemini

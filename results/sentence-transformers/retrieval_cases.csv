@@ -1,0 +1,61 @@
+query,expected,rank,top1,top1_score
+"high fever, severe pain behind my eyes, body and joint pain, rash",Dengue Fever,4,Typhoid Fever,0.665
+fever with shivering that comes and goes every other day,Malaria,,Fever (general),0.676
+fever slowly increasing for a week with stomach pain and weakness,Typhoid Fever,2,Fever (general),0.593
+"runny nose, sneezing and scratchy throat for 2 days",Common Cold,1,Common Cold,0.697
+sudden high fever with very bad body ache and dry cough,Influenza (Flu),1,Influenza (Flu),0.669
+"lost my sense of smell and taste, have fever and cough",COVID-19 and similar viral respiratory illness,1,COVID-19 and similar viral respiratory illness,0.562
+fever and my wrists and ankles are swollen and very painful,Chikungunya,4,Fever (general),0.58
+my temperature is 101 since yesterday,Fever (general),1,Fever (general),0.451
+"cough for more than 3 weeks, losing weight, sweating at night",Tuberculosis (TB),2,Acute Bronchitis and Cough,0.63
+wheezing and chest tightness at night when there is dust,Asthma,1,Asthma,0.638
+pain on cheeks and forehead with blocked nose and green mucus,Sinusitis,1,Sinusitis,0.714
+throat hurts when swallowing and tonsils have white spots,Sore Throat and Pharyngitis,1,Sore Throat and Pharyngitis,0.667
+"fever, cough with yellow phlegm and sharp chest pain when breathing in",Pneumonia,1,Pneumonia,0.759
+"keep sneezing every morning, itchy watery eyes, no fever",Allergic Rhinitis (Hay Fever),1,Allergic Rhinitis (Hay Fever),0.673
+loose motions and vomiting since morning,Acute Gastroenteritis (Diarrhoea and Vomiting),2,Food Poisoning,0.481
+burning in chest after eating spicy food and sour burps,"Acidity, Gastritis and GERD (Acid Reflux)",1,"Acidity, Gastritis and GERD (Acid Reflux)",0.687
+pain started near belly button and moved to lower right side,Appendicitis,1,Appendicitis,0.549
+"yellow eyes, dark urine and no appetite",Jaundice and Hepatitis,1,Jaundice and Hepatitis,0.639
+haven't passed stool for 5 days and it is hard,Constipation,1,Constipation,0.644
+everyone who ate the biryani at the party is vomiting,Food Poisoning,1,Food Poisoning,0.486
+"stomach cramps and bloating that get better after going to the toilet, worse with stress",Irritable Bowel Syndrome (IBS),1,Irritable Bowel Syndrome (IBS),0.562
+itchy red round patch with clear centre on my thigh,Fungal Skin Infection (Ringworm / Tinea),1,Fungal Skin Infection (Ringworm / Tinea),0.572
+pimples and blackheads on my face,Acne,1,Acne,0.666
+dry itchy patches in elbow creases,Eczema (Atopic Dermatitis),1,Eczema (Atopic Dermatitis),0.61
+thick red patches with silvery scales on knees,Psoriasis,3,Eczema (Atopic Dermatitis),0.504
+raised itchy welts that keep moving around after eating prawns,Hives (Urticaria),1,Hives (Urticaria),0.499
+itchy blisters all over child's body with fever,Chickenpox,1,Chickenpox,0.603
+"burnt my hand on a hot pan, it's red and blistering",Burns (minor),1,Burns (minor),0.623
+"leg is red, hot, swollen and the redness is spreading",Cellulitis (Skin Infection),1,Cellulitis (Skin Infection),0.596
+"whole family itching badly at night, small bumps between fingers",Scabies,1,Scabies,0.624
+a mole on my back changed colour and has uneven edges,Mole and Skin Lesion Changes,1,Mole and Skin Lesion Changes,0.557
+rash on my wrist where my new watch strap touches,Contact Dermatitis,1,Contact Dermatitis,0.499
+one-sided throbbing headache with nausea and light hurts my eyes,Migraine,1,Migraine,0.7
+red sticky eye with crust in the morning,Conjunctivitis (Pink Eye),1,Conjunctivitis (Pink Eye),0.578
+painful red bump on the edge of my eyelid,Stye,1,Stye,0.708
+"ear pain and child keeps pulling his ear, has fever",Ear Infection (Otitis Media) and Earache,1,Ear Infection (Otitis Media) and Earache,0.706
+tooth pain when drinking cold water,Toothache and Dental Infection,1,Toothache and Dental Infection,0.687
+white painful sores inside my mouth,Mouth Ulcers,1,Mouth Ulcers,0.627
+tight band around my head after long hours on laptop,Tension Headache,2,Earwax Blockage,0.45
+"very thirsty all the time, peeing a lot at night, losing weight",Type 2 Diabetes,2,Severe Dehydration,0.564
+"always tired, pale, breathless when climbing stairs",Anaemia (Low Haemoglobin),2,Fatigue (Tiredness),0.506
+my BP reading was 160/100 today,Hypertension (High Blood Pressure),1,Hypertension (High Blood Pressure),0.429
+"gaining weight, always feeling cold, hair falling, constipated",Thyroid Disorders,1,Thyroid Disorders,0.487
+"knee pain when climbing stairs, stiff in the morning for few minutes",Joint Pain and Osteoarthritis,1,Joint Pain and Osteoarthritis,0.6
+lower back pain after lifting heavy box,Low Back Pain,1,Low Back Pain,0.633
+burning while urinating and need to go very often,Urinary Tract Infection (UTI),1,Urinary Tract Infection (UTI),0.692
+very bad cramping pain in my side going to the groin with blood in urine,Kidney Stones,1,Kidney Stones,0.623
+"irregular periods, acne and facial hair growth",Polycystic Ovary Syndrome (PCOS),2,Acne,0.549
+severe cramps in lower tummy during my periods,Menstrual Cramps (Dysmenorrhoea),1,Menstrual Cramps (Dysmenorrhoea),0.696
+white curd-like discharge and itching down there,Vaginal Infections,1,Vaginal Infections,0.673
+my father has crushing chest pain going to his jaw and he is sweating,Heart Attack Warning Signs,1,Heart Attack Warning Signs,0.395
+grandmother's face suddenly drooped and she can't lift one arm,Stroke Warning Signs (BE FAST),2,Head Injury,0.289
+lips swelling and difficulty breathing after a bee sting,Anaphylaxis (Severe Allergic Reaction),1,Anaphylaxis (Severe Allergic Reaction),0.572
+"worked outside in the sun, now confused with very hot dry skin",Heat Stroke and Heat Exhaustion,4,Eczema (Atopic Dermatitis),0.482
+dog bit my leg this morning,Cuts and Wounds,1,Cuts and Wounds,0.414
+"constant worry, heart racing and can't relax",Anxiety,1,Anxiety,0.718
+"feeling sad and empty for weeks, no interest in anything",Depression,1,Depression,0.612
+can't fall asleep at night and tired all day,Insomnia (Sleep Problems),1,Insomnia (Sleep Problems),0.695
+room spinning when I turn my head in bed,Dizziness and Vertigo,1,Dizziness and Vertigo,0.499
+"vegetarian, tingling in feet and very tired",Vitamin D and B12 Deficiency,1,Vitamin D and B12 Deficiency,0.55

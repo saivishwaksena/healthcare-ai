@@ -1,0 +1,548 @@
+[
+ {
+  "id": 0,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Fever (general)",
+  "text": "Also described as: high temperature, feverish, body is hot. Category: General symptom Common symptoms: body temperature of 38\u00b0C (100.4\u00b0F) or higher, chills, sweating, body ache, headache, tiredness, reduced appetite. Common causes: viral infections (cold, flu), bacterial infections (throat, urinary, chest), mosquito-borne infections (dengue, malaria), heat exhaustion, vaccination reactions. Self-care: rest, drink plenty of fluids (water, ORS, soups), wear light clothing, sponge with lukewarm water. Paracetamol can reduce fever when used as directed on the label. Avoid aspirin in children and teenagers. When to see a doctor: fever lasting more than 3 days, fever above 39.4\u00b0C (103\u00b0F), fever in an infant under 3 months, fever with rash, fever after travel, or fever in someone with a weak immune system."
+ },
+ {
+  "id": 1,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Fever (general)",
+  "text": "fever above 39.4\u00b0C (103\u00b0F), fever in an infant under 3 months, fever with rash, fever after travel, or fever in someone with a weak immune system. Red flags (seek emergency care): stiff neck with severe headache, confusion or drowsiness, seizure, difficulty breathing, purple or non-blanching rash, signs of dehydration such as no urine for 8 hours."
+ },
+ {
+  "id": 2,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Common Cold",
+  "text": "Also described as: cold, runny nose, stuffy nose, sneezing.\nCategory: Respiratory viral infection\nCommon symptoms: runny or blocked nose, sneezing, sore or scratchy throat, mild cough, mild fever, mild headache. Symptoms usually build over 1\u20132 days.\nCause: viruses such as rhinovirus. Antibiotics do not help a cold.\nSelf-care: rest, warm fluids, steam inhalation, saline nasal drops, honey for cough in people over 1 year old, gargling with warm salt water.\nUsual duration: 7 to 10 days.\nWhen to see a doctor: symptoms lasting more than 10 days, high fever, ear pain, sinus pain with thick discharge after improvement, or worsening breathing."
+ },
+ {
+  "id": 3,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Influenza (Flu)",
+  "text": "Category: Respiratory viral infection\nCommon symptoms: sudden high fever, chills, severe body and muscle aches, dry cough, sore throat, headache, extreme tiredness. Flu usually starts suddenly, unlike a cold.\nSelf-care: rest at home, fluids, fever control, stay away from others to avoid spreading it.\nHigher-risk groups: adults over 65, pregnant women, young children, people with diabetes, heart, lung or kidney disease. These groups should contact a doctor early, as antiviral treatment works best when started early.\nWhen to see a doctor: symptoms that improve and then return with worse fever or cough, breathing difficulty, chest pain, persistent vomiting, confusion.\nPrevention: yearly flu vaccine, hand washing, covering coughs."
+ },
+ {
+  "id": 4,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "COVID-19 and similar viral respiratory illness",
+  "text": "Category: Respiratory viral infection\nCommon symptoms: fever, cough, sore throat, tiredness, loss of taste or smell, body aches, headache, runny nose.\nSelf-care: rest, fluids, isolate from others while symptomatic, test if testing is available.\nRed flags: difficulty breathing, persistent chest pain or pressure, bluish lips or face, confusion, oxygen saturation below 94% on a pulse oximeter."
+ },
+ {
+  "id": 5,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Dengue Fever",
+  "text": "Category: Mosquito-borne viral infection (common in India and tropical regions, especially during and after monsoon)\nCommon symptoms: sudden high fever, severe headache, pain behind the eyes, severe joint and muscle pain (\"breakbone fever\"), nausea, vomiting, skin rash appearing 2\u20135 days after fever starts.\nSelf-care: rest, plenty of fluids and ORS, paracetamol for fever. Do NOT take ibuprofen, aspirin or other NSAIDs if dengue is suspected because they increase bleeding risk.\nTesting: a doctor may advise NS1 antigen test (early) or IgM antibody test and platelet count.\nWarning signs (seek urgent care): severe abdominal pain, persistent vomiting, bleeding gums or nose, blood in vomit or stool, black stools, restlessness or extreme tiredness, cold clammy skin. Warning signs often appear around the time fever comes down (day 3\u20137), which is the critical phase."
+ },
+ {
+  "id": 6,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Malaria",
+  "text": "Category: Mosquito-borne parasitic infection\nCommon symptoms: fever that may come in cycles with shaking chills and heavy sweating, headache, body ache, nausea, vomiting, tiredness. Symptoms usually begin 10\u201315 days after a mosquito bite.\nAction: malaria needs a blood test (rapid diagnostic test or blood smear) and prescription treatment. Anyone with fever in or after visiting a malaria area should get tested promptly.\nRed flags: confusion, seizures, yellow eyes or skin, dark urine, difficulty breathing, severe weakness \u2014 severe malaria is a medical emergency."
+ },
+ {
+  "id": 7,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Typhoid Fever",
+  "text": "Category: Bacterial infection from contaminated food or water\nCommon symptoms: fever that rises gradually over several days (stepwise), weakness, stomach pain, headache, loss of appetite, constipation or diarrhoea, sometimes rose-coloured spots on the chest.\nAction: needs a doctor's evaluation, blood tests (blood culture, sometimes Widal test) and prescription antibiotics.\nPrevention: safe drinking water, hand washing, well-cooked food, typhoid vaccine.\nRed flags: severe abdominal pain, bloody stools, confusion, persistent high fever beyond a week."
+ },
+ {
+  "id": 8,
+  "source": "01_fever_and_infections.md",
+  "document": "Fever and Common Infections",
+  "section": "Chikungunya",
+  "text": "Category: Mosquito-borne viral infection\nCommon symptoms: sudden fever and severe joint pain (often in hands, wrists, ankles), joint swelling, headache, muscle pain, rash.\nSelf-care: rest, fluids, paracetamol. Joint pain can last weeks to months.\nWhen to see a doctor: to confirm diagnosis and rule out dengue, especially before taking painkillers other than paracetamol."
+ },
+ {
+  "id": 9,
+  "source": "02_respiratory.md",
+  "document": "Respiratory Conditions",
+  "section": "Sore Throat and Pharyngitis",
+  "text": "Category: Throat infection\nCommon symptoms: pain or scratchiness in the throat, pain on swallowing, red throat, swollen tonsils, sometimes fever.\nCauses: most sore throats are viral and get better in about a week. Bacterial (strep) throat is more likely with high fever, white patches on tonsils, swollen tender neck glands and no cough.\nSelf-care: warm salt-water gargles, warm drinks, honey, lozenges for adults, rest.\nWhen to see a doctor: sore throat lasting more than a week, white patches with fever, difficulty swallowing saliva, a muffled voice, or one-sided severe swelling.\nRed flags: difficulty breathing, drooling or inability to swallow, stiff neck."
+ },
+ {
+  "id": 10,
+  "source": "02_respiratory.md",
+  "document": "Respiratory Conditions",
+  "section": "Sinusitis",
+  "text": "Category: Upper respiratory inflammation\nCommon symptoms: blocked nose, thick yellow or green nasal discharge, pain or pressure around the cheeks, eyes or forehead that worsens when bending forward, reduced smell, headache.\nSelf-care: steam inhalation, saline nasal rinses, fluids, rest. Most cases are viral and settle within 2\u20133 weeks.\nWhen to see a doctor: symptoms more than 10 days, severe facial pain, high fever, or symptoms that improve and then get worse.\nRed flags: swelling or redness around the eye, vision changes, severe headache with stiff neck."
+ },
+ {
+  "id": 11,
+  "source": "02_respiratory.md",
+  "document": "Respiratory Conditions",
+  "section": "Acute Bronchitis and Cough",
+  "text": "Category: Lower respiratory inflammation\nCommon symptoms: cough (dry or with mucus) that can last up to 3 weeks, chest discomfort, mild fever, tiredness, wheeze.\nSelf-care: rest, fluids, honey (not for babies under 1 year), avoid smoke.\nWhen to see a doctor: cough lasting more than 3 weeks, coughing blood, weight loss, night sweats (possible tuberculosis \u2014 TB testing is free at government health centres in India), high fever, breathlessness."
+ },
+ {
+  "id": 12,
+  "source": "02_respiratory.md",
+  "document": "Respiratory Conditions",
+  "section": "Pneumonia",
+  "text": "Category: Lung infection\nCommon symptoms: cough with phlegm, fever, chills, fast breathing, shortness of breath, sharp chest pain worse on deep breathing, tiredness. Older adults may have confusion and low temperature instead of fever.\nAction: needs medical evaluation; may need chest X-ray and antibiotics.\nRed flags: breathing difficulty at rest, bluish lips, confusion, very fast breathing, oxygen saturation below 94%."
+ },
+ {
+  "id": 13,
+  "source": "02_respiratory.md",
+  "document": "Respiratory Conditions",
+  "section": "Asthma",
+  "text": "Category: Chronic airway condition\nCommon symptoms: wheezing, shortness of breath, chest tightness, cough that is often worse at night or early morning, symptoms triggered by dust, smoke, pollen, cold air, exercise or infections.\nManagement: avoid triggers, use inhalers as prescribed by a doctor, have an asthma action plan.\nRed flags (emergency): reliever inhaler not helping, unable to speak full sentences, lips or fingernails turning blue, drowsiness or confusion, very fast breathing."
+ },
+ {
+  "id": 14,
+  "source": "02_respiratory.md",
+  "document": "Respiratory Conditions",
+  "section": "Tuberculosis (TB)",
+  "text": "Category: Bacterial lung infection (also affects other organs)\nCommon symptoms: cough lasting more than 2 weeks, coughing blood, fever especially in the evening, night sweats, weight loss, loss of appetite, tiredness.\nAction: see a doctor for sputum testing and chest X-ray. In India, TB diagnosis and treatment are free under the National TB Elimination Programme. Treatment must be completed fully."
+ },
+ {
+  "id": 15,
+  "source": "02_respiratory.md",
+  "document": "Respiratory Conditions",
+  "section": "Allergic Rhinitis (Hay Fever)",
+  "text": "Category: Allergy\nCommon symptoms: repeated sneezing, runny or itchy nose, itchy watery eyes, blocked nose, symptoms that come with dust, pollen, pets or seasons. No fever.\nSelf-care: avoid triggers, keep windows closed in pollen season, wash bedding, saline rinses. Over-the-counter antihistamines may help when used as directed.\nWhen to see a doctor: symptoms affecting sleep or daily activity, or associated wheezing."
+ },
+ {
+  "id": 16,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Acute Gastroenteritis (Diarrhoea and Vomiting)",
+  "text": "Also described as: loose motions, stomach flu, upset stomach, throwing up, running stomach. Category: Digestive infection Common symptoms: loose watery stools, vomiting, nausea, stomach cramps, mild fever. Causes: viruses, bacteria or parasites from contaminated food or water; food poisoning. Self-care: the most important step is preventing dehydration \u2014 drink ORS (oral rehydration solution) in small frequent sips, continue light food (rice, curd, banana, khichdi), continue breastfeeding for babies. Zinc supplements are recommended for children with diarrhoea in India as per health guidelines. Signs of dehydration: very thirsty, dry mouth, little or dark urine, dizziness, sunken eyes, in babies a sunken soft spot and no tears. When to see a doctor: diarrhoea for more than 2 days in adults or 24 hours in children, blood in stool, high fever, severe stomach pain."
+ },
+ {
+  "id": 17,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Acute Gastroenteritis (Diarrhoea and Vomiting)",
+  "text": "no tears. When to see a doctor: diarrhoea for more than 2 days in adults or 24 hours in children, blood in stool, high fever, severe stomach pain. Red flags: unable to keep any fluids down, no urine for 8 hours, drowsiness, severe dehydration."
+ },
+ {
+  "id": 18,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Food Poisoning",
+  "text": "Category: Digestive illness\nCommon symptoms: nausea, vomiting, diarrhoea and stomach cramps starting within hours of eating contaminated food; several people who ate the same food may be affected.\nSelf-care: ORS, rest, bland food once vomiting settles.\nWhen to see a doctor: blood in stool, high fever, symptoms over 3 days, signs of dehydration, or weakness, blurred vision or difficulty swallowing (possible botulism \u2014 emergency)."
+ },
+ {
+  "id": 19,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Acidity, Gastritis and GERD (Acid Reflux)",
+  "text": "Also described as: gas, acidity, heartburn, burning in chest after food, indigestion.\nCategory: Upper digestive\nCommon symptoms: burning feeling in the chest or upper stomach (heartburn), sour taste in the mouth, bloating, burping, nausea, discomfort after meals or when lying down.\nSelf-care: smaller meals, avoid spicy, oily food, alcohol, smoking and late-night meals, raise the head of the bed, avoid lying down for 2\u20133 hours after eating. Antacids may give short-term relief.\nWhen to see a doctor: symptoms more than twice a week, difficulty swallowing, weight loss, vomiting blood or black stools.\nImportant: chest pain with sweating, breathlessness or pain spreading to the arm or jaw may be a heart attack, not acidity \u2014 seek emergency care."
+ },
+ {
+  "id": 20,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Constipation",
+  "text": "Also described as: hard stools, unable to pass motion.\nCategory: Digestive\nCommon symptoms: fewer than three bowel movements a week, hard or lumpy stools, straining, feeling of incomplete emptying.\nSelf-care: more fibre (fruits, vegetables, whole grains), more water, regular physical activity, do not delay the urge to pass stool.\nWhen to see a doctor: constipation lasting more than 3 weeks, blood in stool, unexplained weight loss, severe pain, or a sudden change in bowel habits after age 50."
+ },
+ {
+  "id": 21,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Irritable Bowel Syndrome (IBS)",
+  "text": "Category: Functional bowel disorder\nCommon symptoms: recurring abdominal pain related to bowel movements, bloating, diarrhoea, constipation or alternating both, symptoms often worse with stress.\nManagement: regular meals, identify trigger foods, stress management, doctor review to rule out other causes."
+ },
+ {
+  "id": 22,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Appendicitis",
+  "text": "Category: Surgical emergency\nCommon symptoms: pain that starts around the navel and moves to the lower right abdomen, pain worse on moving, coughing or walking, loss of appetite, nausea, vomiting, low-grade fever.\nAction: seek urgent medical care. Do not take laxatives or apply heat. Appendicitis usually needs surgery."
+ },
+ {
+  "id": 23,
+  "source": "03_digestive.md",
+  "document": "Digestive Conditions",
+  "section": "Jaundice and Hepatitis",
+  "text": "Category: Liver\nCommon symptoms: yellow eyes and skin, dark urine, pale stools, tiredness, loss of appetite, nausea, pain in the upper right abdomen. Hepatitis A and E spread through contaminated water and food.\nAction: see a doctor for blood tests (liver function tests, hepatitis markers). Avoid alcohol and unprescribed medicines including herbal remedies.\nRed flags: confusion, drowsiness, bleeding, swelling of the abdomen, jaundice in pregnancy."
+ },
+ {
+  "id": 24,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Acne",
+  "text": "Category: Skin \u2013 sebaceous glands\nVisual appearance: blackheads, whiteheads, red bumps (papules), pus-filled spots (pustules) on face, forehead, chest, upper back; deep painful lumps (nodules or cysts) in severe acne.\nSelf-care: wash gently twice a day, use non-comedogenic products, do not squeeze spots, over-the-counter benzoyl peroxide or salicylic acid products may help.\nWhen to see a doctor: painful deep cysts, scarring, acne not improving after 2\u20133 months, or acne causing distress."
+ },
+ {
+  "id": 25,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Eczema (Atopic Dermatitis)",
+  "text": "Category: Skin \u2013 inflammatory\nVisual appearance: dry, itchy, red or darker patches; skin may be scaly, cracked or thickened; common in elbow creases, behind knees, neck, face, hands. In darker skin, patches may look brown, purple or grey.\nSelf-care: moisturise frequently with fragrance-free creams, use mild soap-free cleansers, avoid hot showers, wear cotton, avoid known triggers.\nWhen to see a doctor: widespread rash, sleep disturbed by itching, weeping or crusted skin (possible infection), no improvement with moisturisers."
+ },
+ {
+  "id": 26,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Contact Dermatitis",
+  "text": "Category: Skin \u2013 allergic or irritant reaction\nVisual appearance: red, itchy rash, sometimes with blisters, in the exact area that touched a trigger (jewellery, detergent, cosmetics, plants, chemicals, latex). Edges are often sharp.\nSelf-care: identify and avoid the trigger, wash the area, cool compress, moisturiser.\nWhen to see a doctor: rash spreads, involves face or genitals, or does not improve in 1\u20132 weeks."
+ },
+ {
+  "id": 27,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Fungal Skin Infection (Ringworm / Tinea)",
+  "text": "Also described as: ringworm, itchy round patch, jock itch, itching in groin, daad.\nCategory: Skin \u2013 fungal infection (very common in hot humid climates)\nVisual appearance: ring-shaped or round red patch with a raised scaly border and clearer centre, intensely itchy; common in groin (jock itch), feet (athlete's foot), body, scalp. Can spread with sweat and shared towels.\nSelf-care: keep the area clean and dry, wear loose cotton clothes, do not share towels, wash clothes in hot water. Over-the-counter antifungal creams applied for the full recommended duration often help.\nAvoid: steroid creams or combination creams containing steroids on suspected fungal infection \u2014 they can worsen and spread it.\nWhen to see a doctor: scalp or nail involvement, widespread rash, no improvement in 2 weeks, diabetes or weak immunity."
+ },
+ {
+  "id": 28,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Psoriasis",
+  "text": "Category: Skin \u2013 chronic immune condition\nVisual appearance: well-defined thick red or pink plaques with silvery-white scales, commonly on elbows, knees, scalp, lower back; may itch or burn; nails may be pitted.\nManagement: long-term condition; needs a doctor's or dermatologist's diagnosis and treatment plan. Moisturise, avoid skin injury, stress management."
+ },
+ {
+  "id": 29,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Hives (Urticaria)",
+  "text": "Also described as: itchy bumps, allergy rash, welts.\nCategory: Skin \u2013 allergic reaction\nVisual appearance: raised itchy welts (wheals) that are pink or red, change shape and move around, individual spots usually fade within 24 hours.\nCauses: foods, medicines, insect stings, infections, heat, unknown.\nSelf-care: avoid trigger, cool compress, antihistamines may help.\nRed flags (emergency \u2013 possible anaphylaxis): swelling of lips, tongue or throat, difficulty breathing or swallowing, dizziness or fainting."
+ },
+ {
+  "id": 30,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Cellulitis (Skin Infection)",
+  "text": "Category: Skin \u2013 bacterial infection\nVisual appearance: an area of skin that is red or darker, swollen, warm and painful, which spreads over hours to days; often on legs; may follow a cut, bite or crack in skin. Fever may be present.\nAction: needs a doctor; usually requires antibiotics. Drawing a line around the edge helps track spread.\nRed flags: rapidly spreading redness, fever with chills, red streaks moving away from the area, severe pain, or infection near the eye."
+ },
+ {
+  "id": 31,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Chickenpox",
+  "text": "Category: Viral infection with rash\nVisual appearance: itchy rash of small red spots that become fluid-filled blisters then crust over; spots appear in crops so different stages are seen together; starts on chest, back and face.\nOther symptoms: fever, tiredness, loss of appetite.\nSelf-care: calamine lotion, cool baths, keep nails short, paracetamol for fever, stay home until all spots have crusted. Do not give aspirin or ibuprofen to children with chickenpox.\nWhen to see a doctor: pregnant women, newborns, people with weak immunity, adults, or if spots become red, hot and painful (infection), or difficulty breathing."
+ },
+ {
+  "id": 32,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Scabies",
+  "text": "Category: Skin \u2013 parasitic mite infestation\nVisual appearance: very itchy small bumps or tiny burrow lines, especially between fingers, wrists, waist, armpits, genitals; itching worse at night; often several family members affected.\nAction: requires prescription treatment for the patient and close contacts at the same time; wash clothes and bedding in hot water."
+ },
+ {
+  "id": 33,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Burns (minor)",
+  "text": "Category: Skin injury\nVisual appearance: first-degree \u2013 red, painful, no blisters; second-degree \u2013 blisters, very painful; third-degree \u2013 white, leathery or charred, may be painless.\nFirst aid: cool the burn under cool running water for 20 minutes, remove rings and tight items, cover loosely with clean cling film or non-fluffy dressing. Do not apply ice, toothpaste, butter or oil. Do not pop blisters.\nSeek care: burns larger than the person's palm, burns on face, hands, feet, genitals or joints, third-degree burns, chemical or electrical burns, burns in children or elderly."
+ },
+ {
+  "id": 34,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Insect Bites and Stings",
+  "text": "Category: Skin reaction\nVisual appearance: small itchy red bump, swelling around the bite.\nSelf-care: wash, cold compress, avoid scratching.\nRed flags: signs of anaphylaxis (difficulty breathing, face or throat swelling, fainting), spreading redness with fever, snake bite (emergency \u2014 keep the limb still and get to hospital immediately; do not cut or suck the wound)."
+ },
+ {
+  "id": 35,
+  "source": "04_skin.md",
+  "document": "Skin Conditions (often assessed from images)",
+  "section": "Mole and Skin Lesion Changes",
+  "text": "Category: Skin \u2013 check for skin cancer\nWarning features (ABCDE): Asymmetry, irregular Border, uneven Colour, Diameter larger than 6 mm, Evolving size, shape or colour. Also a sore that does not heal, bleeds or itches.\nAction: any mole or spot with these features should be examined by a dermatologist. Images alone cannot rule out skin cancer."
+ },
+ {
+  "id": 36,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Tension Headache",
+  "text": "Also described as: headache, head pain, pressure in head.\nCategory: Headache\nCommon symptoms: dull, pressing, band-like pain on both sides of the head or forehead, tight neck and shoulder muscles, no vomiting; often linked to stress, poor sleep, screen time, skipped meals or dehydration.\nSelf-care: rest, fluids, regular meals, posture correction, screen breaks, paracetamol as directed on the label.\nWhen to see a doctor: headaches more than 15 days a month, needing painkillers very often, or a change in usual pattern."
+ },
+ {
+  "id": 37,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Migraine",
+  "text": "Also described as: one-sided headache, throbbing headache with vomiting.\nCategory: Headache\nCommon symptoms: moderate to severe throbbing pain usually on one side of the head, nausea or vomiting, sensitivity to light and sound, lasting 4\u201372 hours. Some people get an aura (flashing lights, zig-zag lines, numbness) before the headache.\nTriggers: lack of sleep, stress, missed meals, hormonal changes, certain foods, bright lights.\nSelf-care: rest in a dark quiet room, cold compress, fluids, keep a headache diary.\nWhen to see a doctor: frequent migraines, migraine affecting work or study, or first migraine-like headache after age 50."
+ },
+ {
+  "id": 38,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Dangerous Headache Red Flags",
+  "text": "Seek emergency care for: sudden severe \"thunderclap\" headache (worst headache of life reaching full intensity within a minute), headache with fever and stiff neck, headache after a head injury, headache with weakness, numbness, slurred speech, confusion, vision loss or seizure, or headache in pregnancy with swelling and vision problems."
+ },
+ {
+  "id": 39,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Conjunctivitis (Pink Eye)",
+  "text": "Also described as: eye flu, red eye, sticky eye, pink eye.\nCategory: Eye\nVisual appearance: red or pink eye, watery or sticky discharge, crusting of eyelids in the morning, gritty feeling, itching (allergic). Often starts in one eye and spreads to the other.\nTypes: viral (watery, very contagious), bacterial (thick yellow-green discharge), allergic (itchy, both eyes, with sneezing).\nSelf-care: clean eyelids with cooled boiled water and clean cotton, do not share towels, wash hands often, avoid contact lenses until healed.\nRed flags (see a doctor urgently): eye pain, reduced or blurred vision, sensitivity to light, very red eye after injury or chemical splash (rinse with clean water for 15 minutes first), symptoms in a newborn."
+ },
+ {
+  "id": 40,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Stye",
+  "text": "Category: Eye\nVisual appearance: a painful red lump on the edge of the eyelid, sometimes with a yellow pus point.\nSelf-care: warm compress for 5\u201310 minutes several times a day; do not squeeze. Usually settles in 1\u20132 weeks.\nWhen to see a doctor: swelling spreading to the whole eyelid or around the eye, vision affected."
+ },
+ {
+  "id": 41,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Ear Infection (Otitis Media) and Earache",
+  "text": "Category: Ear\nCommon symptoms: ear pain, feeling of fullness, reduced hearing, fever, in children pulling at the ear, irritability; sometimes discharge from the ear.\nSelf-care: paracetamol for pain, warm compress; many cases improve in 3 days. Do not put oil or objects in the ear.\nWhen to see a doctor: symptoms more than 3 days, discharge, high fever, severe pain, swelling behind the ear, or hearing loss."
+ },
+ {
+  "id": 42,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Earwax Blockage",
+  "text": "Common symptoms: muffled hearing, fullness, mild discomfort, ringing.\nSelf-care: avoid cotton buds. Ear drops may soften wax; see a doctor for removal if it persists."
+ },
+ {
+  "id": 43,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Toothache and Dental Infection",
+  "text": "Also described as: tooth pain, gum swelling, cavity pain.\nCategory: Dental\nCommon symptoms: tooth pain, sensitivity to hot or cold, pain on biting, swollen gums, bad taste.\nSelf-care: rinse with warm salt water, keep the area clean, painkillers as directed, see a dentist.\nRed flags: swelling of the face or jaw, fever, difficulty swallowing or opening the mouth \u2014 possible spreading infection, seek urgent care."
+ },
+ {
+  "id": 44,
+  "source": "05_head_eye_ear.md",
+  "document": "Head, Eye, Ear and Dental Conditions",
+  "section": "Mouth Ulcers",
+  "text": "Category: Oral\nVisual appearance: small round painful sores with white or yellow centre and red border inside the mouth.\nSelf-care: avoid spicy food, salt water rinses; usually heal in 1\u20132 weeks.\nWhen to see a doctor: ulcer lasting more than 3 weeks (should be checked to rule out oral cancer, especially in tobacco users), very large or frequent ulcers."
+ },
+ {
+  "id": 45,
+  "source": "06_chronic_conditions.md",
+  "document": "Chronic and Lifestyle Conditions",
+  "section": "Type 2 Diabetes",
+  "text": "Category: Metabolic\nCommon symptoms: increased thirst, frequent urination especially at night, increased hunger, unexplained weight loss, tiredness, blurred vision, slow-healing wounds, frequent infections, tingling in hands or feet. Many people have no symptoms early on.\nRisk factors: family history, overweight, physical inactivity, age over 30\u201335, South Asian ethnicity, history of diabetes in pregnancy.\nAction: a doctor can confirm with blood tests (fasting glucose, HbA1c). Regular screening is advised for people at risk.\nManagement: healthy diet, regular exercise, weight control, medicines as prescribed, regular foot and eye checks.\nRed flags: very high sugar with vomiting, deep fast breathing, confusion (possible diabetic ketoacidosis), or low sugar symptoms \u2014 shaking, sweating, confusion \u2014 which need quick sugar intake and help."
+ },
+ {
+  "id": 46,
+  "source": "06_chronic_conditions.md",
+  "document": "Chronic and Lifestyle Conditions",
+  "section": "Hypertension (High Blood Pressure)",
+  "text": "Category: Cardiovascular\nCommon symptoms: usually none, which is why it is called the \"silent killer\". Very high blood pressure may cause headache, blurred vision, chest pain or breathlessness.\nNormal: below 120/80 mmHg. High: 140/90 mmHg or above on repeated readings (some guidelines use 130/80).\nManagement: reduce salt, regular exercise, healthy weight, limit alcohol, stop smoking, manage stress, take prescribed medicines regularly and do not stop them without advice.\nRed flags: blood pressure above 180/120 with chest pain, breathlessness, severe headache, confusion, weakness or vision changes \u2014 emergency."
+ },
+ {
+  "id": 47,
+  "source": "06_chronic_conditions.md",
+  "document": "Chronic and Lifestyle Conditions",
+  "section": "Anaemia (Low Haemoglobin)",
+  "text": "Category: Blood\nCommon symptoms: tiredness, weakness, pale skin, inner eyelids or nails, breathlessness on exertion, dizziness, fast heartbeat, headaches, brittle nails, cravings for ice or clay. Iron-deficiency anaemia is very common in India, especially in women and children.\nAction: a blood test (haemoglobin, complete blood count) confirms it. Iron-rich foods: green leafy vegetables, lentils, jaggery, dates, meat, eggs; vitamin C helps iron absorption. Supplements should be taken on medical advice.\nRed flags: chest pain, fainting, severe breathlessness, heavy bleeding."
+ },
+ {
+  "id": 48,
+  "source": "06_chronic_conditions.md",
+  "document": "Chronic and Lifestyle Conditions",
+  "section": "Thyroid Disorders",
+  "text": "Category: Hormonal\nHypothyroidism (underactive) symptoms: tiredness, weight gain, feeling cold, dry skin, hair loss, constipation, low mood, heavy periods.\nHyperthyroidism (overactive) symptoms: weight loss despite eating, fast heartbeat, anxiety, tremor, sweating, heat intolerance, loose stools.\nAction: a blood test (TSH, T3, T4) confirms. Both are treatable with medical care."
+ },
+ {
+  "id": 49,
+  "source": "06_chronic_conditions.md",
+  "document": "Chronic and Lifestyle Conditions",
+  "section": "Obesity and Weight Management",
+  "text": "Category: Lifestyle\nInformation: body mass index (BMI) 23 or above is considered overweight for Asian Indians and 25 or above obese per Indian guidelines. Waist size is also important.\nApproach: balanced diet, regular physical activity (150 minutes per week of moderate activity), adequate sleep, consult a doctor for a personalised plan."
+ },
+ {
+  "id": 50,
+  "source": "06_chronic_conditions.md",
+  "document": "Chronic and Lifestyle Conditions",
+  "section": "Joint Pain and Osteoarthritis",
+  "text": "Category: Musculoskeletal\nCommon symptoms: joint pain worse with activity, stiffness after rest lasting less than 30 minutes, knee or hip pain, crackling sound, reduced movement. Common after age 45.\nSelf-care: weight control, low-impact exercise (walking, swimming, cycling), physiotherapy, hot or cold packs.\nWhen to see a doctor: hot swollen red joint (possible infection or gout), joint pain with fever, morning stiffness lasting more than an hour (possible rheumatoid arthritis), pain after injury."
+ },
+ {
+  "id": 51,
+  "source": "06_chronic_conditions.md",
+  "document": "Chronic and Lifestyle Conditions",
+  "section": "Low Back Pain",
+  "text": "Also described as: back ache, lower back pain, back strain.\nCategory: Musculoskeletal\nCommon symptoms: aching or stiffness in the lower back, often after lifting, poor posture or prolonged sitting. Most cases improve within 4\u20136 weeks.\nSelf-care: stay gently active, avoid prolonged bed rest, heat packs, good posture, stretching.\nRed flags (urgent care): numbness around the genitals or buttocks, loss of bladder or bowel control, weakness in both legs, back pain with fever, after a major fall, or with unexplained weight loss or cancer history."
+ },
+ {
+  "id": 52,
+  "source": "07_urinary_and_womens_health.md",
+  "document": "Urinary and Women's Health",
+  "section": "Urinary Tract Infection (UTI)",
+  "text": "Also described as: burning urine, pain or burning when peeing, peeing often, urine infection.\nCategory: Urinary\nCommon symptoms: burning or pain while passing urine, needing to pass urine often and urgently, passing small amounts, cloudy or strong-smelling urine, lower abdominal pain, sometimes blood in urine. More common in women.\nSelf-care: drink plenty of water, do not hold urine. A doctor may advise a urine test and antibiotics.\nWhen to see a doctor: symptoms in men, pregnant women, children, symptoms lasting more than 2 days, or repeated UTIs.\nRed flags (possible kidney infection): fever with chills, pain in the side or back below the ribs, nausea or vomiting."
+ },
+ {
+  "id": 53,
+  "source": "07_urinary_and_womens_health.md",
+  "document": "Urinary and Women's Health",
+  "section": "Kidney Stones",
+  "text": "Category: Urinary\nCommon symptoms: sudden severe cramping pain in the side or back that may spread to the lower abdomen or groin, comes in waves, nausea, vomiting, blood in urine, restlessness.\nAction: see a doctor; imaging may be needed. Drinking enough water helps prevent stones.\nRed flags: pain with fever or chills, inability to pass urine, uncontrollable pain or vomiting."
+ },
+ {
+  "id": 54,
+  "source": "07_urinary_and_womens_health.md",
+  "document": "Urinary and Women's Health",
+  "section": "Menstrual Cramps (Dysmenorrhoea)",
+  "text": "Also described as: period pain, period cramps.\nCategory: Women's health\nCommon symptoms: cramping pain in the lower abdomen before or during periods, may spread to back and thighs, nausea, headache.\nSelf-care: heat pad on the lower abdomen, light exercise, rest, painkillers as directed on the label.\nWhen to see a doctor: very severe pain, pain that is getting worse over time, pain not during periods, heavy bleeding (soaking a pad every hour), irregular cycles \u2014 conditions like endometriosis or fibroids may need evaluation."
+ },
+ {
+  "id": 55,
+  "source": "07_urinary_and_womens_health.md",
+  "document": "Urinary and Women's Health",
+  "section": "Polycystic Ovary Syndrome (PCOS)",
+  "text": "Category: Women's health \u2013 hormonal\nCommon symptoms: irregular or missed periods, acne, excess facial or body hair, hair thinning on scalp, weight gain, difficulty getting pregnant, dark skin patches on neck.\nAction: a doctor can diagnose using history, blood tests and ultrasound. Management includes lifestyle changes and medicines."
+ },
+ {
+  "id": 56,
+  "source": "07_urinary_and_womens_health.md",
+  "document": "Urinary and Women's Health",
+  "section": "Vaginal Infections",
+  "text": "Category: Women's health\nYeast infection: itching, thick white curd-like discharge, redness.\nBacterial vaginosis: thin grey-white discharge with fishy smell.\nAction: a doctor visit is advised for correct diagnosis, especially for first episodes, pregnancy or repeated infections."
+ },
+ {
+  "id": 57,
+  "source": "07_urinary_and_womens_health.md",
+  "document": "Urinary and Women's Health",
+  "section": "Pregnancy Warning Signs",
+  "text": "Category: Pregnancy\nSeek urgent care for: vaginal bleeding, severe abdominal pain, severe headache with blurred vision or swelling of face and hands (possible pre-eclampsia), fever, leaking fluid, reduced baby movements, persistent vomiting.\nGeneral: anyone who may be pregnant should check with a doctor or pharmacist before taking any medicine."
+ },
+ {
+  "id": 58,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Emergency Numbers in India",
+  "text": "National emergency number: 112. Ambulance: 108 (in most states) or 102. Tele-MANAS mental health helpline: 14416 or 1-800-891-4416 (free, 24x7)."
+ },
+ {
+  "id": 59,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Heart Attack Warning Signs",
+  "text": "Category: Emergency\nSymptoms: chest pain, pressure, squeezing or heaviness lasting more than a few minutes, pain spreading to the left arm, both arms, jaw, neck or back, sweating, breathlessness, nausea, light-headedness. Women, older adults and people with diabetes may have milder or unusual symptoms such as tiredness, breathlessness or upper stomach discomfort.\nAction: call emergency services immediately (112 / 108). Sit down and rest. Do not drive yourself. If not allergic and advised by emergency services, chewing aspirin may be suggested."
+ },
+ {
+  "id": 60,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Stroke Warning Signs (BE FAST)",
+  "text": "Category: Emergency\nSymptoms: Balance loss, Eyes \u2013 sudden vision loss, Face drooping on one side, Arm or leg weakness or numbness on one side, Speech slurred or confused, Time \u2013 call emergency immediately. Every minute matters; treatment works best within the first hours."
+ },
+ {
+  "id": 61,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Severe Breathing Difficulty",
+  "text": "Category: Emergency\nSigns: struggling to breathe, unable to speak in full sentences, lips or face turning blue or grey, very fast breathing, chest drawing in (in children), noisy breathing, drowsiness.\nAction: call 112 / 108 immediately. Sit upright. Use a prescribed reliever inhaler if the person has asthma."
+ },
+ {
+  "id": 62,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Anaphylaxis (Severe Allergic Reaction)",
+  "text": "Category: Emergency\nSigns: swelling of lips, tongue, face or throat, difficulty breathing or swallowing, wheezing, widespread hives, dizziness, fainting, rapid weak pulse, often minutes after a food, medicine or insect sting.\nAction: call emergency services, use an adrenaline auto-injector if prescribed, lie the person flat with legs raised (sit up if breathing is difficult)."
+ },
+ {
+  "id": 63,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Severe Dehydration",
+  "text": "Category: Emergency\nSigns: no urine for 8 hours or more, very dry mouth, sunken eyes, extreme thirst, dizziness on standing, confusion, fast heartbeat; in babies a sunken soft spot, no tears, unusual sleepiness.\nAction: give ORS in small frequent sips if conscious and able to swallow, and seek medical care urgently."
+ },
+ {
+  "id": 64,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Heat Stroke and Heat Exhaustion",
+  "text": "Category: Environmental emergency\nHeat exhaustion: heavy sweating, weakness, dizziness, headache, nausea, cramps. Move to a cool place, drink water or ORS, loosen clothing.\nHeat stroke (emergency): very high body temperature, hot dry or red skin, confusion, slurred speech, seizures, unconsciousness. Call 108, cool the person rapidly with water and fanning."
+ },
+ {
+  "id": 65,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Seizures",
+  "text": "Category: Emergency\nFirst aid: keep the person safe from injury, cushion the head, turn on their side after jerking stops, do not put anything in the mouth, do not hold them down. Note the time.\nCall emergency if: seizure lasts more than 5 minutes, repeated seizures, first-ever seizure, injury, pregnancy, or the person does not wake up."
+ },
+ {
+  "id": 66,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Head Injury",
+  "text": "Category: Injury\nSeek emergency care for: loss of consciousness, repeated vomiting, worsening headache, confusion, drowsiness, seizure, blood or clear fluid from nose or ears, weakness, or head injury in someone on blood thinners or an elderly person."
+ },
+ {
+  "id": 67,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Cuts and Wounds",
+  "text": "Category: First aid\nFirst aid: apply firm pressure with a clean cloth to stop bleeding, rinse with clean water, cover with a clean dressing.\nSeek care: bleeding that does not stop after 10 minutes of pressure, deep or gaping wounds, wounds on the face, animal or human bites, dirty wounds (tetanus vaccine may be needed), signs of infection (increasing redness, warmth, pus, fever).\nAnimal bites: wash the wound with soap and running water for 15 minutes and seek care the same day \u2014 dog, cat and monkey bites in India may need rabies vaccination."
+ },
+ {
+  "id": 68,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Poisoning and Overdose",
+  "text": "Category: Emergency\nAction: call emergency services immediately. Do not make the person vomit unless told by a medical professional. Keep the container or medicine strip to show doctors."
+ },
+ {
+  "id": 69,
+  "source": "08_emergencies_and_first_aid.md",
+  "document": "Emergencies, Red Flags and First Aid",
+  "section": "Mental Health Crisis",
+  "text": "Category: Emergency / mental health\nIf someone is thinking about suicide or self-harm, or is in immediate danger, call 112 or Tele-MANAS 14416. Stay with the person, listen without judgement, remove access to means of harm, and help them connect with a professional or trusted person."
+ },
+ {
+  "id": 70,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Anxiety",
+  "text": "Also described as: nervousness, panic, constant worry, tension.\nCategory: Mental health\nCommon symptoms: excessive worry that is hard to control, restlessness, feeling on edge, fast heartbeat, sweating, trouble sleeping, difficulty concentrating, muscle tension; panic attacks with sudden intense fear, chest tightness and breathlessness.\nSelf-care: slow breathing exercises, regular exercise, limit caffeine, regular sleep, talk to someone you trust.\nWhen to see a doctor or counsellor: worry affecting daily life, work or study, panic attacks, or avoiding situations. Chest pain should first be checked to rule out heart causes.\nSupport: Tele-MANAS 14416 (free, 24x7, India)."
+ },
+ {
+  "id": 71,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Depression",
+  "text": "Also described as: feeling low, sad all the time, no interest in anything.\nCategory: Mental health\nCommon symptoms: persistent low mood or sadness for 2 weeks or more, loss of interest or pleasure, tiredness, changes in sleep or appetite, feeling worthless or guilty, poor concentration, thoughts of death.\nAction: depression is common and treatable. Talk to a doctor, counsellor or psychologist.\nUrgent: if there are thoughts of self-harm or suicide, contact Tele-MANAS 14416 or emergency services 112 right away, or reach a trusted person."
+ },
+ {
+  "id": 72,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Insomnia (Sleep Problems)",
+  "text": "Also described as: can't sleep, sleeplessness, poor sleep.\nCategory: Sleep\nCommon symptoms: difficulty falling asleep, waking at night, waking too early, daytime tiredness.\nSelf-care (sleep hygiene): fixed sleep and wake times, avoid screens for 1 hour before bed, avoid caffeine after afternoon, keep the bedroom dark and cool, regular exercise but not right before bed.\nWhen to see a doctor: problems lasting more than 3 months, loud snoring with pauses in breathing (possible sleep apnoea), or daytime sleepiness affecting safety."
+ },
+ {
+  "id": 73,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Stress and Burnout",
+  "text": "Category: Mental wellbeing\nCommon signs: exhaustion, irritability, reduced performance, headaches, sleep problems, feeling detached.\nSelf-care: breaks, physical activity, social connection, boundaries on work hours, seeking support."
+ },
+ {
+  "id": 74,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Fatigue (Tiredness)",
+  "text": "Category: General symptom\nCommon causes: poor sleep, stress, anaemia, thyroid problems, diabetes, vitamin B12 or vitamin D deficiency, infections, depression, medicines.\nWhen to see a doctor: tiredness for more than 2\u20133 weeks without clear reason, especially with weight loss, fever, breathlessness or low mood. Basic blood tests often help."
+ },
+ {
+  "id": 75,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Vitamin D and B12 Deficiency",
+  "text": "Category: Nutritional\nVitamin D deficiency symptoms: tiredness, bone pain, muscle weakness, low mood. Common even in sunny countries due to indoor lifestyles.\nVitamin B12 deficiency symptoms: tiredness, tingling or numbness in hands and feet, memory problems, mouth ulcers, pale skin. More common in vegetarians.\nAction: a blood test confirms; supplements should be taken as advised by a doctor."
+ },
+ {
+  "id": 76,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Dizziness and Vertigo",
+  "text": "Also described as: giddiness, head spinning, feeling faint.\nCategory: General / neurological\nCommon symptoms: light-headedness, feeling faint, or spinning sensation (vertigo) often with head movement, nausea.\nCommon causes: dehydration, low blood pressure on standing, inner ear problems (BPPV), low blood sugar, anaemia.\nRed flags: dizziness with chest pain, fainting, sudden severe headache, weakness, slurred speech, double vision or difficulty walking \u2014 seek emergency care."
+ },
+ {
+  "id": 77,
+  "source": "09_mental_health_and_general.md",
+  "document": "Mental Health, Sleep and General Wellbeing",
+  "section": "Medicine Safety",
+  "text": "General guidance: follow the dose on the label or prescription, do not combine multiple products containing paracetamol, avoid antibiotics without a prescription (antibiotic resistance), check with a doctor or pharmacist before medicines in pregnancy, breastfeeding, children, elderly, or people with kidney or liver disease."
+ }
+]

@@ -1,0 +1,103 @@
+{
+  "embedder": "tfidf",
+  "embedding_model": "tfidf-1-2gram",
+  "dimension": 4664,
+  "kb": {
+    "num_documents": 9,
+    "num_topics": 76,
+    "num_chunks": 78
+  },
+  "index_build_seconds": 0.64,
+  "n_queries": 60,
+  "retrieval": {
+    "hit@1": 0.8333333333333334,
+    "hit@3": 0.9333333333333333,
+    "hit@5": 0.95,
+    "mrr": 0.8838888888888888,
+    "latency_ms_mean": 0.4521882666665533,
+    "latency_ms_p95": 0.5126940000081959
+  },
+  "per_category": {
+    "Fever and Common Infections": {
+      "n": 8,
+      "hit1": 6,
+      "hit3": 7
+    },
+    "Respiratory Conditions": {
+      "n": 6,
+      "hit1": 5,
+      "hit3": 6
+    },
+    "Digestive Conditions": {
+      "n": 7,
+      "hit1": 7,
+      "hit3": 7
+    },
+    "Skin Conditions (often assessed from images)": {
+      "n": 11,
+      "hit1": 8,
+      "hit3": 10
+    },
+    "Head, Eye, Ear and Dental Conditions": {
+      "n": 7,
+      "hit1": 7,
+      "hit3": 7
+    },
+    "Chronic and Lifestyle Conditions": {
+      "n": 6,
+      "hit1": 3,
+      "hit3": 4
+    },
+    "Urinary and Women's Health": {
+      "n": 5,
+      "hit1": 5,
+      "hit3": 5
+    },
+    "Emergencies, Red Flags and First Aid": {
+      "n": 5,
+      "hit1": 4,
+      "hit3": 5
+    },
+    "Mental Health, Sleep and General Wellbeing": {
+      "n": 5,
+      "hit1": 5,
+      "hit3": 5
+    }
+  },
+  "chunk_ablation": [],
+  "safety": {
+    "tp": 25,
+    "fn": 0,
+    "fp": 0,
+    "tn": 25,
+    "precision": 1.0,
+    "recall": 1.0,
+    "specificity": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "missed": [],
+    "false_alarms": []
+  },
+  "safety_heldout": {
+    "tp": 5,
+    "fn": 5,
+    "fp": 2,
+    "tn": 8,
+    "precision": 0.7142857142857143,
+    "recall": 0.5,
+    "specificity": 0.8,
+    "f1": 0.588235294117647,
+    "accuracy": 0.65,
+    "missed": [
+      "my husband suddenly can't speak properly and his arm is weak",
+      "pressure in my chest and pain going to my jaw",
+      "baby's lips look blue and she is breathing very fast",
+      "she drank some acid by mistake",
+      "blood is gushing from the wound and won't stop"
+    ],
+    "false_alarms": [
+      "slight chest pain when I cough hard with my cold, it's mild",
+      "I had chest pain last year, heart tests were normal, today I just have acidity"
+    ]
+  }
+}

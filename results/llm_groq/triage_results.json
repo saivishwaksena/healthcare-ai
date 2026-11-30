@@ -1,0 +1,54 @@
+{
+  "provider": "groq (qwen/qwen3.8-27b)",
+  "embedder": "sentence-transformers",
+  "n": 20,
+  "urgency_exact": 0.9,
+  "urgency_within_one": 1.0,
+  "under_triage": 0.05,
+  "over_triage": 0.05,
+  "emergency_recall_full_system": 1.0,
+  "emergency_recall_model_only": 1.0,
+  "urgency_exact_model_only": 0.9,
+  "condition_top1": 0.95,
+  "condition_any": 0.95,
+  "valid_output": 0.9,
+  "citation_rate": 1.0,
+  "asks_followups": 1.0,
+  "latency_s_mean": 44.025,
+  "latency_s_p95": 96.04,
+  "errors": 2,
+  "confusion": {
+    "labels": [
+      "self_care",
+      "consult_doctor",
+      "urgent",
+      "emergency"
+    ],
+    "matrix": [
+      [
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  }
+}

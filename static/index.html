@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthCare AI — Preliminary Health Assessment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%230f766e'/><path d='M10 6h4v4h4v4h-4v4h-4v-4H6v-4h4z' fill='white'/></svg>" />
+</head>
+<body>
+  <div class="app">
+    <!-- ============ Sidebar / dashboard ============ -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="logo">
+          <svg viewBox="0 0 24 24"><path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z"/></svg>
+        </div>
+        <div>
+          <div class="brand-name">HealthCare AI</div>
+          <div class="brand-sub">Preliminary assessment</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="/" class="active"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>Symptom chat</a>
+        <a href="/evaluation"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Evaluation</a>
+      </nav>
+
+      <button class="btn btn-primary btn-block" id="newChat">
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+        New consultation
+      </button>
+
+      <section class="panel">
+        <h3>This consultation</h3>
+        <div class="stat-row">
+          <div class="stat"><span class="stat-num" id="statTurns">0</span><span class="stat-label">Messages</span></div>
+          <div class="stat"><span class="stat-num" id="statConditions">0</span><span class="stat-label">Conditions</span></div>
+        </div>
+        <div class="field-label">Highest urgency</div>
+        <div id="statUrgency"><span class="badge badge-muted">Not assessed</span></div>
+        <div class="field-label">Conditions considered</div>
+        <ul class="cond-list" id="condList"><li class="muted">None yet</li></ul>
+        <button class="btn btn-ghost btn-block" id="downloadBtn" disabled>
+          <svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>
+          Download summary
+        </button>
+      </section>
+
+      <section class="panel">
+        <h3>System</h3>
+        <dl class="sys">
+          <dt>AI model</dt><dd id="sysModel">—</dd>
+          <dt>Image analysis</dt><dd id="sysVision">—</dd>
+          <dt>Retrieval</dt><dd id="sysEmbed">—</dd>
+          <dt>Knowledge base</dt><dd id="sysKb">—</dd>
+        </dl>
+      </section>
+
+      <div class="side-foot">
+        <strong>Emergency?</strong> Call <a href="tel:112">112</a> or <a href="tel:108">108</a>.<br />
+        Mental health: Tele-MANAS <a href="tel:14416">14416</a>
+      </div>
+    </aside>
+
+    <!-- ============ Main chat ============ -->
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="topbar-title">
+          <h1>Symptom assistant</h1>
+          <span class="status-pill" id="statusPill"><span class="dot"></span>Connecting…</span>
+        </div>
+      </header>
+
+      <div class="chat" id="chat">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">
+            <svg viewBox="0 0 24 24"><path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z"/></svg>
+          </div>
+          <h2>How are you feeling today?</h2>
+          <p>Describe your symptoms or upload a photo (for example a skin rash or an eye problem).
+             I'll suggest possible causes, ask follow-up questions, and tell you when to see a doctor.</p>
+          <div class="suggestions">
+            <button class="chip">I've had fever, headache and body pain for 3 days</button>
+            <button class="chip">I have an itchy red circular patch on my arm</button>
+            <button class="chip">Burning sensation while urinating since yesterday</button>
+            <button class="chip">My child has loose motions and is vomiting</button>
+          </div>
+        </div>
+      </div>
+
+      <form class="composer" id="composer">
+        <div class="preview" id="preview" hidden>
+          <img id="previewImg" alt="Selected image preview" />
+          <div class="preview-meta"><span id="previewName"></span><span class="muted" id="previewSize"></span></div>
+          <button type="button" class="icon-btn" id="removeImg" aria-label="Remove image">
+            <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="input-row">
+          <label class="icon-btn attach" title="Attach image (JPG, PNG, WEBP, max 15 MB, auto-resized)">
+            <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden />
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>
+          </label>
+          <textarea id="input" rows="1" placeholder="Describe your symptoms…" maxlength="4000"></textarea>
+          <button type="submit" class="send" id="sendBtn" aria-label="Send">
+            <svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+        <div class="composer-note">Not a diagnosis. Always consult a qualified doctor for medical decisions.</div>
+      </form>
+      <div class="drop-overlay" id="dropOverlay">Drop image to attach</div>
+    </main>
+  </div>
+
+  <!-- ============ Consent modal ============ -->
+  <div class="modal-backdrop" id="consent" hidden>
+    <div class="modal">
+      <div class="modal-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <h2>Before you start</h2>
+      <ul>
+        <li>HealthCare AI gives <strong>preliminary information</strong>, not a medical diagnosis.</li>
+        <li>It can make mistakes. Always confirm with a qualified doctor.</li>
+        <li>In an emergency, call <strong>112</strong> or <strong>108</strong> immediately.</li>
+        <li>Avoid sharing your name, phone number or other identifying details.</li>
+      </ul>
+      <button class="btn btn-primary btn-block" id="consentBtn">I understand, continue</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

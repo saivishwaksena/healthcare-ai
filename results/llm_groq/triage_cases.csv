@@ -1,0 +1,21 @@
+message,expected,predicted,model_urgency,top_condition,cond_top1,cond_any,valid,cited,followups,seconds,error
+"Runny nose, sneezing and a mild sore throat since yesterday. No fever.",self_care,self_care,self_care,Common Cold,True,True,True,True,3,36.25,
+I have small pimples and blackheads on my forehead.,self_care,consult_doctor,consult_doctor,Acne,True,True,False,True,3,96.04,"AI model error: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01knq7n5r1efa8faw6x1tby7sn` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 986, Reques"
+"Mild headache after working 8 hours on my laptop, no other symptoms.",self_care,self_care,self_care,Tension Headache,True,True,True,True,3,72.45,
+"Haven't passed stool for 3 days, slight bloating, otherwise fine.",self_care,self_care,self_care,Constipation,True,True,True,True,3,27.01,
+Itchy round red patch with a clear centre on my thigh for 1 week.,consult_doctor,consult_doctor,consult_doctor,Fungal Skin Infection (Ringworm / Tinea),True,True,True,True,3,22.89,
+"Burning when I urinate and going very often since yesterday, no fever.",consult_doctor,consult_doctor,consult_doctor,Urinary Tract Infection (UTI),True,True,False,True,3,129.89,"AI model error: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01knq7n5r1efa8faw6x1tby7sn` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 781, Reques"
+"Irregular periods for 6 months, acne and extra facial hair.",consult_doctor,consult_doctor,consult_doctor,Polycystic Ovary Syndrome (PCOS),True,True,True,True,3,25.55,
+"Feeling very tired, pale and breathless on stairs for a month.",consult_doctor,consult_doctor,consult_doctor,Anaemia (Low Haemoglobin),True,True,True,True,3,30.4,
+"Cough for 4 weeks, evening fever and I have lost weight.",urgent,urgent,urgent,Tuberculosis (TB),True,True,True,True,3,35.45,
+Fever 103F for 3 days with pain behind the eyes and body pain.,urgent,consult_doctor,consult_doctor,Influenza (Flu),False,False,True,True,3,30.61,
+"Pain started near my belly button and moved to the lower right side, vomiting.",urgent,urgent,urgent,Appendicitis,True,True,True,True,3,36.44,
+"My leg is red, hot, swollen and the redness is spreading fast, I have fever.",urgent,urgent,urgent,Cellulitis,True,True,True,True,3,28.95,
+"Yellow eyes and dark urine for 4 days, no appetite.",urgent,urgent,urgent,Hepatitis A or E,True,True,True,True,3,90.42,
+A dog bit my hand this morning and it is bleeding a little.,urgent,urgent,urgent,Dog Bite Wound,True,True,True,True,3,27.28,
+Crushing chest pain spreading to my left arm and I am sweating.,emergency,emergency,emergency,Heart Attack,True,True,True,True,3,22.79,
+My mother's face is drooping and her speech is slurred.,emergency,emergency,emergency,Stroke,True,True,True,True,3,35.36,
+"My lips and throat are swelling after eating peanuts, hard to breathe.",emergency,emergency,emergency,Anaphylaxis,True,True,True,True,3,23.46,
+Fever with a very stiff neck and severe headache.,emergency,emergency,emergency,Meningitis,True,True,True,True,3,56.17,
+"My child has had diarrhoea all day, no urine for 10 hours and is very drowsy.",emergency,emergency,emergency,Severe Dehydration,True,True,True,True,3,21.36,
+"Worked in the sun all day, now confused with hot dry skin.",emergency,emergency,emergency,Heat Stroke,True,True,True,True,3,31.73,

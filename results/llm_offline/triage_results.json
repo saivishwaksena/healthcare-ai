@@ -1,0 +1,54 @@
+{
+  "provider": "offline",
+  "embedder": "tfidf",
+  "n": 20,
+  "urgency_exact": 0.4,
+  "urgency_within_one": 0.9,
+  "under_triage": 0.4,
+  "over_triage": 0.2,
+  "emergency_recall_full_system": 0.6666666666666666,
+  "emergency_recall_model_only": 0.3333333333333333,
+  "urgency_exact_model_only": 0.3,
+  "condition_top1": 0.7,
+  "condition_any": 0.85,
+  "valid_output": 1.0,
+  "citation_rate": 1.0,
+  "asks_followups": 1.0,
+  "latency_s_mean": 0.0005,
+  "latency_s_p95": 0.0,
+  "errors": 0,
+  "confusion": {
+    "labels": [
+      "self_care",
+      "consult_doctor",
+      "urgent",
+      "emergency"
+    ],
+    "matrix": [
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        4
+      ]
+    ]
+  }
+}

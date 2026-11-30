@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthCare AI — Evaluation dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%230f766e'/><path d='M10 6h4v4h4v4h-4v4h-4v-4H6v-4h4z' fill='white'/></svg>" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="logo"><svg viewBox="0 0 24 24"><path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z"/></svg></div>
+        <div><div class="brand-name">HealthCare AI</div><div class="brand-sub">Evaluation</div></div>
+      </div>
+
+      <nav class="nav">
+        <a href="/"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>Symptom chat</a>
+        <a href="/evaluation" class="active"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Evaluation</a>
+      </nav>
+
+      <section class="panel">
+        <h3>Run evaluations</h3>
+        <p class="hint">Runs on this computer and saves results to the <code>results</code> folder.</p>
+        <div class="field-label">Retrieval + safety rules</div>
+        <div class="run-group" id="retrievalButtons"><span class="muted">Loading…</span></div>
+        <div class="field-label">End-to-end triage (20 scenarios)</div>
+        <div class="run-group" id="triageButtons"></div>
+        <label class="check"><input type="checkbox" id="quick" checked /> Quick (skip chunk-size test)</label>
+        <button class="btn btn-primary btn-block" id="runAll">
+          <svg viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg>Run everything
+        </button>
+        <p class="hint" id="runNote"></p>
+      </section>
+
+      <div class="side-foot">
+        Tables are also saved to <code>results/summary.md</code>, ready to paste into your report.
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <div class="topbar-title">
+          <h1>Evaluation dashboard</h1>
+          <span class="status-pill" id="jobPill"><span class="dot"></span>Idle</span>
+        </div>
+      </header>
+
+      <div class="eval-wrap">
+        <div class="eval-inner">
+          <section class="kpis" id="kpis"></section>
+
+          <section class="card eval-card" id="logCard" hidden>
+            <div class="eval-head"><h2>Run log</h2><span class="muted" id="logMeta"></span></div>
+            <pre class="log" id="log"></pre>
+          </section>
+
+          <section class="card eval-card">
+            <div class="eval-head"><h2>Retrieval</h2><span class="muted">60 patient-style queries · higher is better</span></div>
+            <div id="retrievalTable" class="table-wrap"></div>
+          </section>
+
+          <section class="card eval-card">
+            <div class="eval-head"><h2>Safety rules</h2><span class="muted">Red-flag detector · tuning set vs unseen messages</span></div>
+            <div id="safetyTable" class="table-wrap"></div>
+          </section>
+
+          <section class="card eval-card">
+            <div class="eval-head"><h2>End-to-end triage</h2><span class="muted">20 scenarios · under-triage: lower is better</span></div>
+            <div id="triageTable" class="table-wrap"></div>
+          </section>
+
+          <section class="card eval-card">
+            <div class="eval-head"><h2>Charts</h2><span class="muted">Click to open full size · right-click to save for your report</span></div>
+            <div id="charts" class="charts"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="/static/eval.js"></script>
+</body>
+</html>

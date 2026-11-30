@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+httpx>=0.27
+# Optional free local embeddings (EMBEDDING_BACKEND=sentence-transformers). Too large for Vercel.
+# sentence-transformers>=3.0

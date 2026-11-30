@@ -1,0 +1,9 @@
+{
+  "fingerprint": "6585397793ccd2c2",
+  "embedder": "sentence-transformers",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "num_chunks": 78,
+  "num_documents": 9,
+  "num_topics": 76
+}

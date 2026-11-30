@@ -1,0 +1,11 @@
+tests/
+scripts/
+venv/
+.venv/
+.env
+**/__pycache__/
+.pytest_cache/
+*.zip
+*.ps1
+*.bat
+results/logs/

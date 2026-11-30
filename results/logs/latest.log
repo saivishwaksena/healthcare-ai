@@ -1,0 +1,15 @@
+$ -u scripts/evaluate.py --backend tfidf --no-ablation
+
+Embedder: tfidf (tfidf-1-2gram, 4664-d), 78 chunks, 60 queries
+ ~ rank=2  high fever, severe pain behind my eyes, body and joint pai -> Chikungunya
+Traceback (most recent call last):
+  File "C:\Users\khush\Downloads\healthcare-ai\healthcare-ai\scripts\evaluate.py", line 235, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\khush\Downloads\healthcare-ai\healthcare-ai\scripts\evaluate.py", line 142, in main
+    print(f" {mark} rank={r['rank'] or '-':<2} {r['query'][:58]:58s} -> {r['top1'][:40]}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2717' in position 1: character maps to <undefined>
