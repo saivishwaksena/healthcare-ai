@@ -24,7 +24,12 @@
     return `<div class="call-row">${buttons}</div><div class="call-note">On a phone this opens the dialer. On a computer, call from your phone.</div>`;
   }
 
+  // The conversation is saved in this browser tab (sessionStorage) so it survives switching to the
+  // Evaluation page or refreshing. It is cleared by "New consultation" or by closing the tab,
+  // so health details are not left behind on a shared device.
+  const STORE_KEY = "hcai-chat-v1";
   let sessionId = newId();
+  let savedTurns = []; // [{text, img (small thumbnail data URL), bot}]
   let pendingImage = null;
   let busy = false;
   const transcript = []; // for the downloadable summary
@@ -165,7 +170,8 @@
     busy = true; sendBtn.disabled = true;
 
     const img = pendingImage;
-    addUser(text, img ? img.url : null);
+    const thumb = img ? await thumbnail(img.file) : null;
+    addUser(text, thumb || (img ? img.url : null));
     input.value = ""; autosize(); clearImage(false);
     const stopTyping = addTyping(!!img);
 
@@ -192,6 +198,8 @@
         conditions_seen: Object.entries(sessionStats.conditions).map(([name, likelihood]) => ({ name, likelihood })),
       });
       transcript.push({ user: text + (img ? " [image]" : ""), bot: data });
+      savedTurns.push({ text, img: thumb, bot: data });
+      saveChat();
       if (data.error) toast(data.error.slice(0, 200) + " (showing knowledge-base answer)");
     } catch (err) {
       stopTyping();
@@ -199,6 +207,54 @@
     } finally {
       busy = false; sendBtn.disabled = false; input.focus();
     }
+  }
+
+  /* ---------------- keep the chat when switching pages ---------------- */
+  function thumbnail(file) {
+    // small JPEG copy (max 320 px) for redisplay; the full image is only sent to the server
+    return new Promise((resolve) => {
+      const im = new Image();
+      im.onload = () => {
+        const scale = Math.min(1, 320 / Math.max(im.width, im.height));
+        const c = document.createElement("canvas");
+        c.width = Math.round(im.width * scale); c.height = Math.round(im.height * scale);
+        c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
+        resolve(c.toDataURL("image/jpeg", 0.75));
+      };
+      im.onerror = () => resolve(null);
+      im.src = URL.createObjectURL(file);
+    });
+  }
+
+  function saveChat() {
+    const state = { sessionId, history, sessionStats, turns: savedTurns };
+    try {
+      sessionStorage.setItem(STORE_KEY, JSON.stringify(state));
+    } catch {
+      // storage full (many photos): keep the text, drop the thumbnails
+      try {
+        sessionStorage.setItem(STORE_KEY, JSON.stringify({ ...state, turns: savedTurns.map((t) => ({ ...t, img: null })) }));
+      } catch {}
+    }
+  }
+
+  function restoreChat() {
+    let state = null;
+    try { state = JSON.parse(sessionStorage.getItem(STORE_KEY) || "null"); } catch {}
+    if (!state || !Array.isArray(state.turns) || !state.turns.length) return;
+    sessionId = state.sessionId || sessionId;
+    history = Array.isArray(state.history) ? state.history : [];
+    Object.assign(sessionStats, state.sessionStats || {});
+    savedTurns = state.turns;
+    for (const t of savedTurns) {
+      addUser(t.text || "", t.img || null);
+      if (t.bot) { addBot(t.bot); transcript.push({ user: (t.text || "") + (t.img ? " [image]" : ""), bot: t.bot }); }
+    }
+    updateDashboard({
+      turns: sessionStats.turns, highest_urgency: sessionStats.highest_urgency,
+      conditions_seen: Object.entries(sessionStats.conditions).map(([name, likelihood]) => ({ name, likelihood })),
+    });
+    chat.style.scrollBehavior = "auto"; chat.scrollTop = chat.scrollHeight; chat.style.scrollBehavior = "";
   }
 
   /* ---------------- image handling ---------------- */
@@ -270,6 +326,7 @@
   $("newChat").addEventListener("click", async () => {
     const fd = new FormData(); fd.append("session_id", sessionId);
     fetch("/api/reset", { method: "POST", body: fd }).catch(() => {});
+    try { sessionStorage.removeItem(STORE_KEY); } catch {}
     location.reload();
   });
 
@@ -290,5 +347,6 @@
   });
 
   resetDashboard();
+  restoreChat();
   loadStatus();
 })();
